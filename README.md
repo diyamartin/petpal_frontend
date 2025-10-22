@@ -1,1 +1,1 @@
-# petpal_frontend
+# PetPal
